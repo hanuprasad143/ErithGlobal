@@ -26,7 +26,7 @@ export default function BreadcrumbTwo() {
     >
       <div
         className="tp-breadcrumb__bg"
-        style={{ backgroundColor: "#f6f4ee" }}
+        style={{ backgroundColor: "#f3f4f8" }}
       ></div>
 
       <div className="tp-shop-banner-space p-relative fix">

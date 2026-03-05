@@ -26,48 +26,49 @@ const menu_data: IMenu[] = [
         id: 1,
         title: "Gaskets",
         dropdown_menus: [
+          { id: 2, title: " Metallic Gaskets ", link: "#" },
+          { id: 3, title: "Gasket Sheet Material", link: "#" },
           {
-            id: 2,
+            id: 4,
             title: "Non-Metallic Gaskets ",
             link: "/products",
           },
           {
-            id: 3,
+            id: 5,
             title: "• CNAF and BLUE-GARD® ",
             link: "/products",
           },
           {
-            id: 4,
+            id: 6,
             title: "• THERMa-PUR®",
             link: "/products",
           },
           {
-            id: 5,
+            id: 7,
             title: "• Gylon®",
             link: "/products",
           },
           {
-            id: 6,
+            id: 8,
             title: "• Multi-Swell™",
             link: "/products",
           },
           {
-            id: 7,
+            id: 9,
             title: "• Stress Saver®",
             link: "/products",
           },
           {
-            id: 8,
+            id: 10,
             title: "• Rubber",
             link: "/products",
           },
           {
-            id: 9,
+            id: 11,
             title: "• Graphite",
             link: "/products",
           },
-          { id: 10, title: " Metallic Gaskets ", link: "#" },
-          { id: 11, title: "Gasket Sheet Material", link: "#" },
+
           // {id:4, title: "Mission & Values", link: "/university-mission" },
           // {id:5, title: "History", link: "/university-history" },
           // {id:6, title: "Our Leadership", link: "/university-leadership" },
@@ -103,7 +104,7 @@ const menu_data: IMenu[] = [
         title: "Specialized Technologies",
         dropdown_menus: [
           { id: 1, title: "Garlock Hygiene Technology", link: "#" },
-          { id: 2, title: "Fire & Safety (ADEL)", link: "#" },
+          { id: 2, title: "Fire & Safety", link: "#" },
           // { id: 3, title: "Common Accessories-Expansion Joints", link: "#" },
           // // {id:4, title: "Mission & Values", link: "/university-mission" },
           // {id:5, title: "History", link: "/university-history" },

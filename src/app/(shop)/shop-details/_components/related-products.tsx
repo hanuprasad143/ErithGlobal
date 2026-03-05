@@ -7,7 +7,7 @@ export default function RelatedProducts() {
     <section className="tp-product-related-area pt-30 pb-10">
       <div className="container">
         <div className="row">
-          <div className="col-lg-12">
+          {/* <div className="col-lg-12">
             <div className="tp-product-related-heading text-center mb-30">
               <h4
                 className="tp-product-related-title"
@@ -29,6 +29,51 @@ export default function RelatedProducts() {
                 Looking for More Solutions?
               </p>
             </div>
+          </div> */}
+          <div className="col-lg-12">
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "center",
+                alignItems: "center",
+              }}
+            >
+              <h5
+                style={{
+                  color: "#fecb00",
+                  marginBottom: "20px",
+                  marginTop: "30px",
+                  fontSize: "25px",
+                }}
+              >
+                Our Portfolio
+              </h5>
+            </div>
+            <p
+              style={{
+                fontSize: "40px",
+                color: "#000",
+                marginBottom: "16px",
+                justifyContent: "center",
+                alignItems: "center",
+                display: "flex",
+              }}
+            >
+              Looking for More Solutions?
+            </p>
+            <p
+              style={{
+                fontSize: "18px",
+                color: "#000",
+                marginBottom: "40px",
+                justifyContent: "center",
+                alignItems: "start",
+                display: "flex",
+              }}
+            >
+              Discover Our Range of Products Built for Your Industry&apos;s
+              Challenges
+            </p>
           </div>
         </div>
         <div className="row">

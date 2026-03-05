@@ -85,9 +85,12 @@ export default function AboutCampus() {
   const [active, setActive] = useState<string>(navItems[0].id);
 
   return (
-    <section className="tp-about-campus-area p-relative pb-20">
+    <section
+      className="tp-about-campus-area p-relative pb-20 pe-0 ps-0 px-0"
+      id="nearby-locations"
+    >
       <div className="container">
-        <div className="row" style={{ paddingTop: 50 }}>
+        <div className="row" style={{ paddingTop: 20 }}>
           {/* LEFT SIDE */}
           <div className="col-lg-4">
             <div
@@ -154,12 +157,23 @@ export default function AboutCampus() {
                 >
                   <div className="tp-about-campus-box p-relative">
                     <div className="tp-about-campus-thumb">
-                      <Image
+                      {/* <Image
                         src={tab.imgSrc}
                         alt={tab.id}
                         width={718}
                         height={482}
                         style={{ height: "auto" }}
+                      /> */}
+                      <Image
+                        src={tab.imgSrc}
+                        alt={tab.id}
+                        width={718}
+                        height={350}
+                        style={{
+                          height: "350px",
+                          objectFit: "cover",
+                          width: "100%",
+                        }}
                       />
                     </div>
 
@@ -208,6 +222,16 @@ export default function AboutCampus() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+        <div className="tp-map-area mb-30 mt-20">
+          <div className="tp-contact-map-content">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d14539.849890984015!2d54.482767351645464!3d24.34779985307368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sOffice%20No.%203%2C%20Plot%20%2384%2C%20Mussafah%20M40%2C%20Abu%20Dhabi!5e0!3m2!1sen!2sin!4v1757593238170!5m2!1sen!2sin"
+              width="600"
+              height="450"
+              style={{borderRadius:"10px"}}
+            ></iframe>
           </div>
         </div>
       </div>

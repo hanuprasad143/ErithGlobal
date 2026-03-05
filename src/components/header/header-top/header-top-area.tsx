@@ -36,7 +36,7 @@ export default function HeaderTopArea() {
           <div className="col-lg-6">
             <div className="tp-heder-info d-flex justify-content-center justify-content-lg-end align-items-center ms-lg-5">
               <div className="tp-header-info-item d-none d-md-block">
-                <Link href="/about">
+                <Link href="/contact#nearby-locations">
                   <span style={{ color: "#292929" }}>Near By Locations</span>
                 </Link>
               </div>
